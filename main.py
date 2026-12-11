@@ -736,10 +736,6 @@ class WiFiCrackingSuite:
         """Start the application"""
         self.root.mainloop()
 
-    def run(self):
-        """Start the application"""
-        self.root.mainloop()
-
 def main():
     """Main entry point for the WiFi Cracking Suite"""
     app = WiFiCrackingSuite()
